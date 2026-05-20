@@ -1,0 +1,177 @@
+{
+  "phishing": {
+    "keywords": ["phishing", "fake email", "scam mail", "suspicious email", "credential", "login", "urgent action", "verify account", "password reset"],
+    "response": "Phishing is a cyber attack where attackers trick you into revealing sensitive information (like passwords or OTPs) through fake emails, messages, or websites.\n\nPrevention: Don’t click unknown links, verify the sender/domain, enable spam filters, and never share passwords/OTPs.",
+    "tips": [
+      "Check the sender’s email address/domain carefully.",
+      "Hover links (don’t click) to preview the real URL.",
+      "Look for urgency/threats like 'account will be closed'.",
+      "Use a password manager and enable MFA where possible."
+    ]
+  },
+  "password_security": {
+    "keywords": ["password", "weak password", "strong password", "2fa", "mfa", "multi factor", "password manager", "reuse", "credential stuffing"],
+    "response": "Strong passwords are long, unique, and hard to guess. Use a mix of upper/lowercase, numbers, and symbols, and avoid reusing passwords across websites.\n\nTip: Prefer a password manager and enable MFA (2FA) when available.",
+    "tips": [
+      "Use 12+ characters when possible.",
+      "Avoid personal info (name, DOB, phone).",
+      "Enable MFA/2FA to reduce account takeover risk.",
+      "Never share passwords via chat/email."
+    ]
+  },
+  "social_engineering": {
+    "keywords": ["social engineering", "impersonation", "pretend", "caller", "support", "bank", "manager", "trick", "manipulate", "bait"],
+    "response": "Social engineering attacks rely on human psychology—attackers impersonate trusted people/services to make you act quickly.\n\nPrevention: Verify requests using official channels, be skeptical of urgency, and don’t share sensitive info unless identity is confirmed.",
+    "tips": [
+      "If pressured, pause and verify.",
+      "Call back using official numbers (not the one in the message).",
+      "Ask for details that only the real entity would know.",
+      "Use least-privilege for sensitive actions."
+    ]
+  },
+  "malware_ransomware": {
+    "keywords": ["malware", "virus", "worm", "trojan", "ransomware", "encrypt", "files locked", "pay", "decrypt", "download", "attachment"],
+    "response": "Malware is malicious software that damages systems or steals data. Ransomware is a type of malware that encrypts your files and demands payment.\n\nPrevention: Don’t open suspicious attachments, keep OS/apps updated, and maintain offline backups.",
+    "tips": [
+      "Keep antivirus/OS updates enabled.",
+      "Beware of unexpected attachments/links.",
+      "Use backups (prefer offline/immutable).",
+      "Limit admin privileges."
+    ]
+  },
+  "safe_browsing": {
+    "keywords": ["safe browsing", "browse safe", "download", "pop-up", "browser", "malicious website", "adware", "cache"],
+    "response": "Safe browsing means avoiding malicious sites and downloads. Watch for suspicious pop-ups, fake download buttons, and unexpected redirects.\n\nPrevention: Use reputable browsers, keep them updated, and use security extensions when needed.",
+    "tips": [
+      "Avoid 'download now' from unknown pages.",
+      "Check URL spelling and HTTPS.",
+      "Install updates promptly.",
+      "Block pop-ups and be cautious with permissions."
+    ]
+  },
+  "otp_scams": {
+    "keywords": ["otp", "one time password", "otp scam", "verification code", "send otp", "bank otp", "shared otp"],
+    "response": "OTP scams trick you into sharing a one-time password (OTP) used for login/transactions. Legit services never ask you to share OTPs.\n\nPrevention: Never share OTPs—even with 'bank support'. If you didn’t request it, report/block the sender.",
+    "tips": [
+      "Never disclose OTP to anyone.",
+      "Don’t trust urgent messages asking for OTP.",
+      "If unsure, contact the official bank/app directly.",
+      "Enable account security alerts."
+    ]
+  },
+  "email_security": {
+    "keywords": ["email security", "phish", "attachments", "spam", "unsubscribe", "mail", "malicious link"],
+    "response": "Secure email habits reduce risk from phishing and malware. Treat unexpected attachments and links as suspicious.\n\nPrevention: Use spam filters, verify senders, and avoid enabling macros.",
+    "tips": [
+      "Don’t open attachments from unknown senders.",
+      "Verify links before entering credentials.",
+      "Enable spam filtering and reports.",
+      "Use MFA for email accounts."
+    ]
+  },
+  "cyberbullying": {
+    "keywords": ["cyberbullying", "bully", "harassment", "threat", "trolling", "abuse"],
+    "response": "Cyberbullying is harassment through digital platforms. Your safety and privacy come first.\n\nPrevention: Don’t engage, save evidence, block/report the account, and seek help from trusted people or institutions.",
+    "tips": [
+      "Save screenshots/URLs as evidence.",
+      "Block/report offending accounts.",
+      "Adjust privacy settings to limit exposure.",
+      "Speak to a trusted adult/authority if threatened."
+    ]
+  },
+  "privacy_protection": {
+    "keywords": ["privacy", "protect my data", "personal data", "location", "tracking", "permissions", "social media", "public profile"],
+    "response": "Privacy protection means limiting what information you share and reducing how it’s tracked.\n\nPrevention: Review app/site permissions, use strong authentication, and be mindful of what you post publicly.",
+    "tips": [
+      "Use app permissions wisely (deny unnecessary access).",
+      "Turn off location sharing when not needed.",
+      "Review privacy settings on social media.",
+      "Avoid oversharing personal details."
+    ]
+  },
+  "fake_website_detection": {
+    "keywords": ["fake website", "phishing site", "fraud website", "lookalike", "typo domain", "certificate", "lock icon"],
+    "response": "Fake websites often look legitimate but have subtle issues like wrong domains, typos, or missing security signals.\n\nPrevention: Check the URL carefully, ensure it matches the real service, and avoid entering credentials on suspicious pages.",
+    "tips": [
+      "Check the domain spelling (e.g., 'paypaI' vs 'paypal').",
+      "Verify the site in the browser address bar.",
+      "Look for HTTPS and a valid certificate (not the only indicator).",
+      "Use bookmarks for known sites."
+    ]
+  },
+  "public_wifi_risks": {
+    "keywords": ["public wifi", "public wi-fi", "wifi risk", "hotspot", "sniffing", "man in the middle", "mitm"],
+    "response": "Public WiFi can expose you to interception attacks like man-in-the-middle (MITM).\n\nPrevention: Avoid sensitive logins on public networks; use a VPN; use HTTPS sites; and consider network isolation/forgetting networks after use.",
+    "tips": [
+      "Avoid banking/email logins on public WiFi.",
+      "Use a VPN for extra protection.",
+      "Prefer HTTPS and keep browsers updated.",
+      "Turn off automatic WiFi connection to unknown networks."
+    ]
+  },
+  "digital_footprint": {
+    "keywords": ["digital footprint", "footprint", "online presence", "data trails", "delete", "remove"],
+    "response": "Your digital footprint is the data you leave behind online (posts, likes, searches, logins). Attackers can use it for targeted scams.\n\nPrevention: Be cautious with what you post, manage privacy settings, and regularly review account activity.",
+    "tips": [
+      "Review posts and remove sensitive info.",
+      "Limit what you make public.",
+      "Use unique passwords and MFA.",
+      "Be careful with third-party app permissions."
+    ]
+  },
+  "greetings": {
+    "keywords": ["hi", "hello", "hey", "good morning", "good evening", "hii"],
+    "response": "Hi! I’m your Cybersecurity Awareness assistant. Ask me anything about phishing, passwords, scams, malware, or safe browsing."
+  },
+  "how_can_i_stay_safe_online": {
+    "keywords": ["how can i stay safe online", "stay safe online", "online safety", "safe online"],
+    "response": "To stay safe online: use strong unique passwords, enable MFA, watch for phishing/scams, keep your device updated, avoid suspicious downloads, and be cautious on public WiFi. If something feels urgent or unusual, verify before acting.",
+    "tips": [
+      "Use MFA/2FA everywhere you can.",
+      "Never share OTPs/passwords.",
+      "Verify URLs and email senders.",
+      "Keep OS and apps updated."
+    ]
+  },
+  "what_is_phishing": {
+    "keywords": ["what is phishing", "phishing meaning"],
+    "response": "Phishing is a social engineering attack that tries to steal your credentials or money by pretending to be a trustworthy person or organization—often via fake emails, websites, or messages."
+  },
+  "how_to_create_strong_passwords": {
+    "keywords": ["how to create strong passwords", "strong password", "password creation"],
+    "response": "Create strong passwords by using long length (12+), avoiding personal info, and using unique passwords for every account. Prefer a password manager and enable MFA for extra protection."
+  },
+  "what_is_malware": {
+    "keywords": ["what is malware", "malware definition"],
+    "response": "Malware is malicious software designed to harm systems, steal data, or gain unauthorized access. Common types include viruses, worms, trojans, and spyware."
+  },
+  "what_is_ransomware": {
+    "keywords": ["what is ransomware", "ransomware definition"],
+    "response": "Ransomware is malware that encrypts your files and demands a ransom to restore access. The safest prevention includes backups, updates, and avoiding suspicious downloads."
+  },
+  "how_to_identify_fake_emails": {
+    "keywords": ["how to identify fake emails", "fake email", "suspicious email", "identify phishing email"],
+    "response": "To identify fake emails: check the sender’s domain, look for spelling/grammar issues, verify links before clicking, and avoid entering credentials from unexpected messages. If there’s urgency or threats, treat it as suspicious."
+  },
+  "what_are_social_engineering_attacks": {
+    "keywords": ["what are social engineering attacks", "social engineering attacks"],
+    "response": "Social engineering attacks manipulate people to perform actions (like sharing credentials or clicking links). Attackers often impersonate support, banks, or colleagues and use urgency to bypass caution."
+  },
+  "how_to_protect_personal_data": {
+    "keywords": ["how to protect personal data", "protect personal data", "personal data security"],
+    "response": "Protect personal data by limiting sharing, using strong authentication (MFA), reviewing privacy settings, and being careful with what you post or store online. Never share sensitive data like OTPs or passwords."
+  },
+  "how_to_avoid_otp_scams": {
+    "keywords": ["how to avoid otp scams", "avoid otp scam"],
+    "response": "Avoid OTP scams by never sharing OTPs with anyone. Legit services will not ask for your OTP. If a message requests OTP urgently, stop and verify using official channels."
+  },
+  "what_should_i_do_if_hacked": {
+    "keywords": ["what should i do if hacked", "i was hacked", "account hacked", "my account was hacked"],
+    "response": "If you think you’re hacked: 1) Disconnect from the internet if needed, 2) Change passwords (starting with email), 3) Enable MFA, 4) Review account sessions, 5) Report to the service provider, and 6) Scan your device for malware. If money was taken, contact your bank immediately."
+  },
+  "fallback": {
+    "keywords": [],
+    "response": "I’m not fully sure I understood that. Try asking about phishing, passwords, scams/OTPs, malware/ransomware, fake websites, public WiFi risks, or privacy protection."
+  }
+}
+

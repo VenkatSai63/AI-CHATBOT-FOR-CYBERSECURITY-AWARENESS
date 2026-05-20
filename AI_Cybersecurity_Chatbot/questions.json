@@ -1,0 +1,115 @@
+{
+  "quiz": [
+    {
+      "question": "What is phishing?",
+      "options": [
+        "A technique to encrypt files",
+        "A social engineering attack to steal credentials or money",
+        "A hardware security device",
+        "A type of firewall"
+      ],
+      "answerIndex": 1,
+      "category": "phishing"
+    },
+    {
+      "question": "Which password is strongest?",
+      "options": [
+        "Name123",
+        "Password!",
+        "Qw7!t9$Lm4!pL7#",
+        "12345678"
+      ],
+      "answerIndex": 2,
+      "category": "password_security"
+    },
+    {
+      "question": "What should you do with suspicious emails?",
+      "options": [
+        "Open attachments to check",
+        "Click links to verify",
+        "Report and avoid interacting; verify sender/domain",
+        "Reply asking for more details"
+      ],
+      "answerIndex": 2,
+      "category": "email_security"
+    },
+    {
+      "question": "What is two-factor authentication (2FA)?",
+      "options": [
+        "Using two different browsers",
+        "Using two security questions",
+        "Using two steps (something you know + something you have/are)",
+        "Turning off passwords"
+      ],
+      "answerIndex": 2,
+      "category": "password_security"
+    },
+    {
+      "question": "What is malware?",
+      "options": [
+        "Malicious software that harms systems or steals data",
+        "A backup file",
+        "A secure update process",
+        "A network cable"
+      ],
+      "answerIndex": 0,
+      "category": "malware_ransomware"
+    },
+    {
+      "question": "Ransomware primarily aims to…",
+      "options": [
+        "Encrypt files and demand a ransom",
+        "Increase system speed",
+        "Remove all viruses permanently",
+        "Improve WiFi signal"
+      ],
+      "answerIndex": 0,
+      "category": "malware_ransomware"
+    },
+    {
+      "question": "How can you identify fake websites?",
+      "options": [
+        "Ignore the URL and just trust the design",
+        "Check domain spelling and security signals; verify the service",
+        "Only trust pop-ups",
+        "Always enter credentials to test"
+      ],
+      "answerIndex": 1,
+      "category": "fake_website_detection"
+    },
+    {
+      "question": "What is the biggest risk of using public WiFi?",
+      "options": [
+        "Faster downloads always",
+        "Man-in-the-middle interception (MITM) and credential exposure",
+        "Unlimited battery life",
+        "Automatic malware removal"
+      ],
+      "answerIndex": 1,
+      "category": "public_wifi_risks"
+    },
+    {
+      "question": "Never share which item with anyone?",
+      "options": [
+        "Your OTP/verification code",
+        "Your hobbies",
+        "Your favorite movie",
+        "Your public profile link"
+      ],
+      "answerIndex": 0,
+      "category": "otp_scams"
+    },
+    {
+      "question": "If you suspect your account is hacked, what is a safe first step?",
+      "options": [
+        "Keep using the account to see what happens",
+        "Change passwords and review sessions (after securing accounts)",
+        "Share the issue publicly to warn others",
+        "Wait for it to fix itself"
+      ],
+      "answerIndex": 1,
+      "category": "what_should_i_do_if_hacked"
+    }
+  ]
+}
+

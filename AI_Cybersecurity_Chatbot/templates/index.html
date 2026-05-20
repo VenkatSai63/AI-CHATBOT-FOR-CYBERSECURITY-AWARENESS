@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Cybersecurity Awareness Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="bg-anim" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">⛨</div>
+        <div>
+          <div class="brand-title">CyberSafe AI</div>
+          <div class="brand-sub">Awareness Chatbot</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-link active" data-target="landing">Home</button>
+        <button class="nav-link" data-target="chat">Chatbot</button>
+        <button class="nav-link" data-target="awareness">Awareness</button>
+        <button class="nav-link" data-target="quiz">Quiz</button>
+        <button class="nav-link" data-target="faq">FAQ</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button id="themeToggle" class="theme-toggle" title="Toggle dark mode">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span>Theme</span>
+        </button>
+
+        <div class="score-mini">
+          <div class="score-mini-title">Awareness Score</div>
+          <div class="score-mini-value" id="scoreMini">0 / 100</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <!-- Landing -->
+      <section id="landing" class="page active">
+        <header class="hero">
+          <div class="hero-content">
+            <h1>
+              AI Chatbot for <span class="neon">Cybersecurity Awareness</span>
+            </h1>
+            <p>
+              Learn phishing, password safety, social engineering, malware/ransomware,
+              fake websites, public WiFi risks, OTP scams, and more—offline, locally, and beginner-friendly.
+            </p>
+
+            <div class="hero-actions">
+              <button class="btn primary" id="startChatBtn">Start chatting</button>
+              <button class="btn ghost" id="viewTipsBtn" type="button">See cybersecurity tips</button>
+            </div>
+
+            <div class="stats-grid" aria-label="Awareness statistics">
+              <div class="stat-card">
+                <div class="stat-value" id="stat1">12+</div>
+                <div class="stat-label">Topics covered</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value" id="stat2">10</div>
+                <div class="stat-label">Quiz questions</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">Offline</div>
+                <div class="stat-label">No paid APIs</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-value">Realtime</div>
+                <div class="stat-label">Rule-based AI replies</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-illustration" aria-hidden="true">
+            <div class="shield">
+              <div class="shield-inner">🛡️</div>
+              <div class="glow"></div>
+            </div>
+            <div class="float-cards">
+              <div class="float-card">Phishing</div>
+              <div class="float-card">Passwords</div>
+              <div class="float-card">Safe Browsing</div>
+            </div>
+          </div>
+        </header>
+
+        <section class="section">
+          <h2 class="section-title">Recent cyber threats (demo)</h2>
+          <div class="threats">
+            <div class="tip-card">
+              <div class="tip-icon">🎣</div>
+              <div>
+                <div class="tip-title">Phishing Emails</div>
+                <div class="tip-desc">Watch for urgency and fake login pages.</div>
+              </div>
+            </div>
+            <div class="tip-card">
+              <div class="tip-icon">🔐</div>
+              <div>
+                <div class="tip-title">Password Reuse</div>
+                <div class="tip-desc">Use unique passwords + MFA to reduce takeover.</div>
+              </div>
+            </div>
+            <div class="tip-card">
+              <div class="tip-icon">🧱</div>
+              <div>
+                <div class="tip-title">Ransomware</div>
+                <div class="tip-desc">Keep backups and avoid suspicious downloads.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Chatbot -->
+      <section id="chat" class="page">
+        <div class="page-header">
+          <div>
+            <h2 class="section-title">Chat with the CyberSafe AI</h2>
+            <p class="muted">Ask about phishing, passwords, scams/OTP, malware/ransomware, and more.</p>
+          </div>
+          <div class="chat-actions">
+            <button class="btn ghost" id="clearChatBtn">Clear chat</button>
+          </div>
+        </div>
+
+        <div class="chat-layout">
+          <div class="chat-window" id="chatWindow" aria-live="polite">
+            <div class="chat-message bot" data-role="bot">
+              <div class="avatar">🤖</div>
+              <div class="bubble">
+                <div class="bot-name">CyberSafe AI</div>
+                <div class="text">Hi! I’m your Cybersecurity Awareness assistant. Ask me anything about phishing, passwords, scams, malware, or safe browsing.</div>
+              </div>
+            </div>
+          </div>
+
+          <form class="chat-input" id="chatForm">
+            <div class="typing-indicator" id="typingIndicator" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <div class="typing-text">Thinking...</div>
+            </div>
+
+            <div class="input-row">
+              <input id="userInput" type="text" placeholder="Type your question..." autocomplete="off" />
+              <button type="submit" class="btn primary">Send</button>
+            </div>
+
+            <div class="chat-hints">
+              <span class="pill">Enter to send</span>
+              <span class="pill">Ask: “What is phishing?”</span>
+              <span class="pill">Ask: “How to avoid OTP scams?”</span>
+            </div>
+          </form>
+        </div>
+
+        <div class="section">
+          <h2 class="section-title">Cybersecurity Tips</h2>
+          <div class="tips-grid" id="tipsGrid"></div>
+        </div>
+      </section>
+
+      <!-- Awareness -->
+      <section id="awareness" class="page">
+        <div class="page-header">
+          <div>
+            <h2 class="section-title">Awareness Dashboard</h2>
+            <p class="muted">Simple explanations with practical prevention steps.</p>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="awarenessCards"></div>
+
+        <section class="section">
+          <h2 class="section-title">Quick Prevention Methods</h2>
+          <div class="tips-grid" id="preventionTips"></div>
+        </section>
+      </section>
+
+      <!-- Quiz -->
+      <section id="quiz" class="page">
+        <div class="page-header">
+          <div>
+            <h2 class="section-title">Cybersecurity Quiz</h2>
+            <p class="muted">Answer all questions and see your awareness level.</p>
+          </div>
+        </div>
+
+        <div class="quiz-wrap">
+          <div class="quiz-card">
+            <div class="quiz-top">
+              <div class="quiz-progress" id="quizProgress">0 / 10</div>
+              <div class="quiz-score" id="quizScore">Score: 0</div>
+            </div>
+
+            <div class="quiz-question" id="quizQuestion"></div>
+
+            <div class="quiz-options" id="quizOptions"></div>
+
+            <div class="quiz-actions">
+              <button class="btn primary" id="nextBtn" type="button" disabled>Next</button>
+              <button class="btn ghost" id="restartQuizBtn" type="button">Restart</button>
+            </div>
+
+            <div class="quiz-result" id="quizResult" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="page">
+        <div class="page-header">
+          <div>
+            <h2 class="section-title">FAQ (Frequently Asked Questions)</h2>
+            <p class="muted">Common cybersecurity questions—answered simply.</p>
+          </div>
+        </div>
+
+        <div class="faq" id="faqList"></div>
+
+        <div class="section">
+          <h2 class="section-title">Submit a question to the chatbot</h2>
+          <p class="muted">Use the Chatbot tab for answers with prevention tips.</p>
+          <button class="btn primary" id="goToChatFromFaq">Go to Chat</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-col">
+          <div class="footer-title">AI Cybersecurity Awareness</div>
+          <div class="footer-text">College submission style • Offline-first • Beginner friendly</div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-title">Developer</div>
+          <div class="footer-text">Your Name • Your College • Your Department</div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-title">Note</div>
+          <div class="footer-text">This project uses a rule-based local dataset (no paid API).</div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</body>
+</html>
+
